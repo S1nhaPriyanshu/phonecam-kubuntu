@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PhoneCam
+GenericName=Android USB Webcam
+Comment=Use your Android phone as a USB webcam for Discord, Zoom, Meet, and OBS
+Exec=phonecam-gui
+Icon=camera-web
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+Keywords=webcam;android;camera;usb;scrcpy;discord;
+StartupNotify=true
